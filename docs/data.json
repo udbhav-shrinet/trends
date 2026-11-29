@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28 23:18 UTC",
-  "date_display": "November 28, 2026",
-  "total_signals": 120,
+  "generated_at": "2026-11-29 05:26 UTC",
+  "date_display": "November 29, 2026",
+  "total_signals": 119,
   "metrics": {
     "google_trends": 20,
     "hacker_news": 15,
@@ -9,27 +9,27 @@
     "huggingface": 12,
     "arxiv": 8,
     "crypto": 8,
-    "fediverse": 14,
+    "fediverse": 13,
     "techmeme": 10,
     "bbc_world": 10,
     "wikipedia": 15
   },
   "sentiment": {
     "fear_and_greed": {
-      "value": "10",
+      "value": "11",
       "sentiment": "Extreme Fear"
     },
     "trending_tags": [
       "Caturday",
       "BooksForTurtles",
-      "AtomicBands",
+      "AuntUnclesPodCasts",
       "bikenite",
-      "ScreenshotSaturday",
+      "AtomicBands",
       "vetaquiunaago",
       "agoesplac2026",
-      "strictly",
-      "bsw",
-      "CatsOfMastodon"
+      "ScreenshotSaturday",
+      "ちんと打つと貴方の本性がわかる見た人強制",
+      "strictly"
     ]
   },
   "channels": {
@@ -37,17 +37,47 @@
       {
         "category": "search",
         "source": "Google Trends (US)",
-        "title": "nashville vs cincinnati",
-        "traffic": "2000+",
+        "title": "emma stone",
+        "traffic": "500+",
         "snippet": "",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "badge": "Search Spike",
-        "metric": "🔥 2000+ searches"
+        "metric": "🔥 500+ searches"
       },
       {
         "category": "search",
         "source": "Google Trends (US)",
-        "title": "carson benge",
+        "title": "john wick",
+        "traffic": "500+",
+        "snippet": "",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "badge": "Search Spike",
+        "metric": "🔥 500+ searches"
+      },
+      {
+        "category": "search",
+        "source": "Google Trends (US)",
+        "title": "winter storm warning",
+        "traffic": "5000+",
+        "snippet": "",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "badge": "Search Spike",
+        "metric": "🔥 5000+ searches"
+      },
+      {
+        "category": "search",
+        "source": "Google Trends (US)",
+        "title": "club america",
+        "traffic": "5000+",
+        "snippet": "",
+        "url": "https://trends.google.com/trending/rss?geo=US",
+        "badge": "Search Spike",
+        "metric": "🔥 5000+ searches"
+      },
+      {
+        "category": "search",
+        "source": "Google Trends (US)",
+        "title": "druski",
         "traffic": "1000+",
         "snippet": "",
         "url": "https://trends.google.com/trending/rss?geo=US",
@@ -57,27 +87,7 @@
       {
         "category": "search",
         "source": "Google Trends (US)",
-        "title": "rocco becht",
-        "traffic": "500+",
-        "snippet": "",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "badge": "Search Spike",
-        "metric": "🔥 500+ searches"
-      },
-      {
-        "category": "search",
-        "source": "Google Trends (US)",
-        "title": "acc championship game",
-        "traffic": "500+",
-        "snippet": "",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "badge": "Search Spike",
-        "metric": "🔥 500+ searches"
-      },
-      {
-        "category": "search",
-        "source": "Google Trends (US)",
-        "title": "wendell carter jr",
+        "title": "jim mora",
         "traffic": "200+",
         "snippet": "",
         "url": "https://trends.google.com/trending/rss?geo=US",
@@ -87,17 +97,17 @@
       {
         "category": "search",
         "source": "Google Trends (US)",
-        "title": "mexico women's national football team",
-        "traffic": "200+",
+        "title": "college football standings oregon",
+        "traffic": "20000+",
         "snippet": "",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "badge": "Search Spike",
-        "metric": "🔥 200+ searches"
+        "metric": "🔥 20000+ searches"
       },
       {
         "category": "search",
         "source": "Google Trends (US)",
-        "title": "san diego st vs washington st",
+        "title": "america fc",
         "traffic": "2000+",
         "snippet": "",
         "url": "https://trends.google.com/trending/rss?geo=US",
@@ -107,17 +117,17 @@
       {
         "category": "search",
         "source": "Google Trends (US)",
-        "title": "furman basketball",
-        "traffic": "200+",
+        "title": "dj lagway",
+        "traffic": "1000+",
         "snippet": "",
         "url": "https://trends.google.com/trending/rss?geo=US",
         "badge": "Search Spike",
-        "metric": "🔥 200+ searches"
+        "metric": "🔥 1000+ searches"
       },
       {
         "category": "search",
         "source": "Google Trends (US)",
-        "title": "concacaf w championship",
+        "title": "kevin love",
         "traffic": "500+",
         "snippet": "",
         "url": "https://trends.google.com/trending/rss?geo=US",
@@ -126,18 +136,8 @@
       },
       {
         "category": "search",
-        "source": "Google Trends (US)",
-        "title": "kansas vs oklahoma st",
-        "traffic": "10000+",
-        "snippet": "",
-        "url": "https://trends.google.com/trending/rss?geo=US",
-        "badge": "Search Spike",
-        "metric": "🔥 10000+ searches"
-      },
-      {
-        "category": "search",
         "source": "Google Trends (GB)",
-        "title": "peter schmeichel",
+        "title": "mike love",
         "traffic": "200+",
         "snippet": "",
         "url": "https://trends.google.com/trending/rss?geo=GB",
@@ -147,37 +147,7 @@
       {
         "category": "search",
         "source": "Google Trends (GB)",
-        "title": "jordan vucenic",
-        "traffic": "500+",
-        "snippet": "",
-        "url": "https://trends.google.com/trending/rss?geo=GB",
-        "badge": "Search Spike",
-        "metric": "🔥 500+ searches"
-      },
-      {
-        "category": "search",
-        "source": "Google Trends (GB)",
-        "title": "akash deep",
-        "traffic": "2000+",
-        "snippet": "",
-        "url": "https://trends.google.com/trending/rss?geo=GB",
-        "badge": "Search Spike",
-        "metric": "🔥 2000+ searches"
-      },
-      {
-        "category": "search",
-        "source": "Google Trends (GB)",
-        "title": "dar e nijaat",
-        "traffic": "200+",
-        "snippet": "",
-        "url": "https://trends.google.com/trending/rss?geo=GB",
-        "badge": "Search Spike",
-        "metric": "🔥 200+ searches"
-      },
-      {
-        "category": "search",
-        "source": "Google Trends (GB)",
-        "title": "dar e nijaat episode 35",
+        "title": "regatul unit",
         "traffic": "100+",
         "snippet": "",
         "url": "https://trends.google.com/trending/rss?geo=GB",
@@ -187,7 +157,47 @@
       {
         "category": "search",
         "source": "Google Trends (GB)",
-        "title": "helen flanagan",
+        "title": "raf lakenheath",
+        "traffic": "10000+",
+        "snippet": "",
+        "url": "https://trends.google.com/trending/rss?geo=GB",
+        "badge": "Search Spike",
+        "metric": "🔥 10000+ searches"
+      },
+      {
+        "category": "search",
+        "source": "Google Trends (GB)",
+        "title": "kelly osbourne",
+        "traffic": "1000+",
+        "snippet": "",
+        "url": "https://trends.google.com/trending/rss?geo=GB",
+        "badge": "Search Spike",
+        "metric": "🔥 1000+ searches"
+      },
+      {
+        "category": "search",
+        "source": "Google Trends (GB)",
+        "title": "prince harry, duke of sussex",
+        "traffic": "2000+",
+        "snippet": "",
+        "url": "https://trends.google.com/trending/rss?geo=GB",
+        "badge": "Search Spike",
+        "metric": "🔥 2000+ searches"
+      },
+      {
+        "category": "search",
+        "source": "Google Trends (GB)",
+        "title": "i",
+        "traffic": "100+",
+        "snippet": "",
+        "url": "https://trends.google.com/trending/rss?geo=GB",
+        "badge": "Search Spike",
+        "metric": "🔥 100+ searches"
+      },
+      {
+        "category": "search",
+        "source": "Google Trends (GB)",
+        "title": "restaurant",
         "traffic": "500+",
         "snippet": "",
         "url": "https://trends.google.com/trending/rss?geo=GB",
@@ -197,7 +207,7 @@
       {
         "category": "search",
         "source": "Google Trends (GB)",
-        "title": "daniel farke",
+        "title": "xbox game pass",
         "traffic": "500+",
         "snippet": "",
         "url": "https://trends.google.com/trending/rss?geo=GB",
@@ -207,199 +217,216 @@
       {
         "category": "search",
         "source": "Google Trends (GB)",
-        "title": "angela rippon",
-        "traffic": "500+",
+        "title": "bbc strictly come dancing",
+        "traffic": "20000+",
         "snippet": "",
         "url": "https://trends.google.com/trending/rss?geo=GB",
         "badge": "Search Spike",
-        "metric": "🔥 500+ searches"
+        "metric": "🔥 20000+ searches"
       },
       {
         "category": "search",
         "source": "Google Trends (GB)",
-        "title": "calvert lewin",
-        "traffic": "200+",
+        "title": "super el niño",
+        "traffic": "2000+",
         "snippet": "",
         "url": "https://trends.google.com/trending/rss?geo=GB",
         "badge": "Search Spike",
-        "metric": "🔥 200+ searches"
-      },
-      {
-        "category": "search",
-        "source": "Google Trends (GB)",
-        "title": "denzel washington",
-        "traffic": "200+",
-        "snippet": "",
-        "url": "https://trends.google.com/trending/rss?geo=GB",
-        "badge": "Search Spike",
-        "metric": "🔥 200+ searches"
+        "metric": "🔥 2000+ searches"
       }
     ],
     "tech": [
       {
         "category": "tech",
         "source": "Hacker News",
-        "title": "Farewell",
-        "author": "nolist_policy",
-        "points": 979,
-        "comments": 394,
-        "url": "https://github.com/p-e-w/heretic/issues/601",
+        "title": "Audible removes download option for purchased audiobooks",
+        "author": "DeepLogin",
+        "points": 1254,
+        "comments": 467,
+        "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
         "badge": "Front Page",
-        "metric": "▲ 979 pts • 💬 394 comments"
+        "metric": "▲ 1,254 pts • 💬 467 comments"
       },
       {
         "category": "tech",
         "source": "Hacker News",
-        "title": "Audible removes download option for purchased audiobooks",
-        "author": "DeepLogin",
-        "points": 966,
-        "comments": 396,
-        "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+        "title": "Farewell",
+        "author": "nolist_policy",
+        "points": 1090,
+        "comments": 425,
+        "url": "https://github.com/p-e-w/heretic/issues/601",
         "badge": "Front Page",
-        "metric": "▲ 966 pts • 💬 396 comments"
+        "metric": "▲ 1,090 pts • 💬 425 comments"
       },
       {
         "category": "tech",
         "source": "Hacker News",
         "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
         "author": "abedelez",
-        "points": 877,
-        "comments": 327,
+        "points": 950,
+        "comments": 368,
         "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
         "badge": "Front Page",
-        "metric": "▲ 877 pts • 💬 327 comments"
-      },
-      {
-        "category": "tech",
-        "source": "Hacker News",
-        "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-        "author": "ComputedCamp995",
-        "points": 588,
-        "comments": 201,
-        "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-        "badge": "Front Page",
-        "metric": "▲ 588 pts • 💬 201 comments"
-      },
-      {
-        "category": "tech",
-        "source": "Hacker News",
-        "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-        "author": "nreece",
-        "points": 567,
-        "comments": 155,
-        "url": "https://unkernel.dev",
-        "badge": "Front Page",
-        "metric": "▲ 567 pts • 💬 155 comments"
-      },
-      {
-        "category": "tech",
-        "source": "Hacker News",
-        "title": "Moratorium",
-        "author": "ultraficial",
-        "points": 534,
-        "comments": 362,
-        "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-        "badge": "Front Page",
-        "metric": "▲ 534 pts • 💬 362 comments"
+        "metric": "▲ 950 pts • 💬 368 comments"
       },
       {
         "category": "tech",
         "source": "Hacker News",
         "title": "Silently degrading the model's capabilities is sabotage",
         "author": "tosh",
-        "points": 533,
-        "comments": 206,
+        "points": 747,
+        "comments": 302,
         "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
         "badge": "Front Page",
-        "metric": "▲ 533 pts • 💬 206 comments"
-      },
-      {
-        "category": "tech",
-        "source": "Hacker News",
-        "title": "Loom seamlessly combines weaving, knitting and braiding",
-        "author": "PaulHoule",
-        "points": 270,
-        "comments": 40,
-        "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-        "badge": "Front Page",
-        "metric": "▲ 270 pts • 💬 40 comments"
-      },
-      {
-        "category": "tech",
-        "source": "Hacker News",
-        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-        "author": "homarp",
-        "points": 242,
-        "comments": 75,
-        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-        "badge": "Front Page",
-        "metric": "▲ 242 pts • 💬 75 comments"
-      },
-      {
-        "category": "tech",
-        "source": "Hacker News",
-        "title": "Diablo II",
-        "author": "doppp",
-        "points": 231,
-        "comments": 90,
-        "url": "https://www.filfre.net/2026/11/diablo-ii/",
-        "badge": "Front Page",
-        "metric": "▲ 231 pts • 💬 90 comments"
-      },
-      {
-        "category": "tech",
-        "source": "Hacker News",
-        "title": "Gmail \"Send as\" ends January 2027",
-        "author": "tombakerbuilds",
-        "points": 194,
-        "comments": 146,
-        "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-        "badge": "Front Page",
-        "metric": "▲ 194 pts • 💬 146 comments"
+        "metric": "▲ 747 pts • 💬 302 comments"
       },
       {
         "category": "tech",
         "source": "Hacker News",
         "title": "Show HN: I made a tiny live replica of SFO",
         "author": "eiiot",
-        "points": 181,
-        "comments": 65,
+        "points": 373,
+        "comments": 117,
         "url": "https://tinysfo.com/",
         "badge": "Front Page",
-        "metric": "▲ 181 pts • 💬 65 comments"
+        "metric": "▲ 373 pts • 💬 117 comments"
+      },
+      {
+        "category": "tech",
+        "source": "Hacker News",
+        "title": "Gmail \"Send as\" ends January 2027",
+        "author": "tombakerbuilds",
+        "points": 348,
+        "comments": 204,
+        "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+        "badge": "Front Page",
+        "metric": "▲ 348 pts • 💬 204 comments"
+      },
+      {
+        "category": "tech",
+        "source": "Hacker News",
+        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+        "author": "homarp",
+        "points": 294,
+        "comments": 91,
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+        "badge": "Front Page",
+        "metric": "▲ 294 pts • 💬 91 comments"
+      },
+      {
+        "category": "tech",
+        "source": "Hacker News",
+        "title": "Diablo II",
+        "author": "doppp",
+        "points": 277,
+        "comments": 103,
+        "url": "https://www.filfre.net/2026/11/diablo-ii/",
+        "badge": "Front Page",
+        "metric": "▲ 277 pts • 💬 103 comments"
+      },
+      {
+        "category": "tech",
+        "source": "Hacker News",
+        "title": "PocketBase has moved off GitHub",
+        "author": "p2detar",
+        "points": 259,
+        "comments": 110,
+        "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+        "badge": "Front Page",
+        "metric": "▲ 259 pts • 💬 110 comments"
+      },
+      {
+        "category": "tech",
+        "source": "Hacker News",
+        "title": "The importance of understanding what the fuck is going on",
+        "author": "notfried",
+        "points": 243,
+        "comments": 149,
+        "url": "https://blog.jsbarretto.com/post/understanding",
+        "badge": "Front Page",
+        "metric": "▲ 243 pts • 💬 149 comments"
       },
       {
         "category": "tech",
         "source": "Hacker News",
         "title": "Computer Disease (2020)",
         "author": "jvanderbot",
-        "points": 172,
-        "comments": 63,
+        "points": 225,
+        "comments": 85,
         "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
         "badge": "Front Page",
-        "metric": "▲ 172 pts • 💬 63 comments"
+        "metric": "▲ 225 pts • 💬 85 comments"
+      },
+      {
+        "category": "tech",
+        "source": "Hacker News",
+        "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+        "author": "dboreham",
+        "points": 178,
+        "comments": 108,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+        "badge": "Front Page",
+        "metric": "▲ 178 pts • 💬 108 comments"
       },
       {
         "category": "tech",
         "source": "Hacker News",
         "title": "Physics Breakthrough Simulator",
         "author": "machinerychorus",
-        "points": 144,
-        "comments": 56,
+        "points": 171,
+        "comments": 66,
         "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
         "badge": "Front Page",
-        "metric": "▲ 144 pts • 💬 56 comments"
+        "metric": "▲ 171 pts • 💬 66 comments"
       },
       {
         "category": "tech",
         "source": "Hacker News",
-        "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-        "author": "BaudouinVH",
-        "points": 144,
-        "comments": 53,
-        "url": "https://scriptor-pro.github.io/luciole-mono/",
+        "title": "Attention Kmart shoppers – music played over the store PA",
+        "author": "ChrisArchitect",
+        "points": 123,
+        "comments": 29,
+        "url": "https://www.attentionshoppers.net/",
         "badge": "Front Page",
-        "metric": "▲ 144 pts • 💬 53 comments"
+        "metric": "▲ 123 pts • 💬 29 comments"
+      },
+      {
+        "category": "tech",
+        "source": "Hacker News",
+        "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+        "author": "zdw",
+        "points": 98,
+        "comments": 36,
+        "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+        "badge": "Front Page",
+        "metric": "▲ 98 pts • 💬 36 comments"
+      },
+      {
+        "category": "tech",
+        "source": "Techmeme",
+        "title": "India's free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical SQL injection bug; over 1,000 live deployments must patch (Simon Sharwood/The Register)",
+        "description": "Simon Sharwood / The Register:\nIndia's free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical S...",
+        "url": "https://www.techmeme.com/261128/p13#a261128p13",
+        "badge": "Curated Tech",
+        "metric": "⚡ Top Industry Story"
+      },
+      {
+        "category": "tech",
+        "source": "Techmeme",
+        "title": "UK's Department for Work and Pensions confirms a cyberattack a day after taking its portal offline; officials say no evidence personal data was compromised (Nadeem Badshah/The Guardian)",
+        "description": "Nadeem Badshah / The Guardian:\nUK's Department for Work and Pensions confirms a cyberattack a day after taking its portal offline;...",
+        "url": "https://www.techmeme.com/261128/p12#a261128p12",
+        "badge": "Curated Tech",
+        "metric": "⚡ Top Industry Story"
+      },
+      {
+        "category": "tech",
+        "source": "Techmeme",
+        "title": "Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive (Simon Willison/Simon Willison's Weblog)",
+        "description": "Simon Willison / Simon Willison's Weblog:\nFrontier LLMs' code-driven AI illustrations are more useful than images from models like...",
+        "url": "https://www.techmeme.com/261128/p11#a261128p11",
+        "badge": "Curated Tech",
+        "metric": "⚡ Top Industry Story"
       },
       {
         "category": "tech",
@@ -463,33 +490,6 @@
         "url": "https://www.techmeme.com/261128/p4#a261128p4",
         "badge": "Curated Tech",
         "metric": "⚡ Top Industry Story"
-      },
-      {
-        "category": "tech",
-        "source": "Techmeme",
-        "title": "Sweden-based Trustly, which lets merchants accept payments via bank transfers, raised $60M from Nordic Capital and others, taking its total funding to $450M+ (John Reynolds/Tech.eu)",
-        "description": "John Reynolds / Tech.eu:\nSweden-based Trustly, which lets merchants accept payments via bank transfers, raised $60M from Nordic Ca...",
-        "url": "https://www.techmeme.com/261128/p3#a261128p3",
-        "badge": "Curated Tech",
-        "metric": "⚡ Top Industry Story"
-      },
-      {
-        "category": "tech",
-        "source": "Techmeme",
-        "title": "COO Jen Wong says 80%+ of Reddit's monetization comes from logged-in users whose time on the site rises from 5 min/day in year one to 40 min/day by year five (Eleanor Pringle/Fortune)",
-        "description": "Eleanor Pringle / Fortune:\nCOO Jen Wong says 80%+ of Reddit's monetization comes from logged-in users whose time on the site rises...",
-        "url": "https://www.techmeme.com/261128/p2#a261128p2",
-        "badge": "Curated Tech",
-        "metric": "⚡ Top Industry Story"
-      },
-      {
-        "category": "tech",
-        "source": "Techmeme",
-        "title": "Embo, which is developing world models for robotics trained on massive amounts of internet video, emerges from stealth with a $110M seed led by a16z (Embo)",
-        "description": "Embo:\nEmbo, which is developing world models for robotics trained on massive amounts of internet video, emerges from stealth with ...",
-        "url": "https://www.techmeme.com/261128/p1#a261128p1",
-        "badge": "Curated Tech",
-        "metric": "⚡ Top Industry Story"
       }
     ],
     "dev": [
@@ -511,7 +511,7 @@
         "language": "Python",
         "url": "https://github.com/jingyaogong/minimind",
         "badge": "Python",
-        "metric": "⭐ +391 today"
+        "metric": "⭐ +395 today"
       },
       {
         "category": "dev",
@@ -521,7 +521,7 @@
         "language": "TypeScript",
         "url": "https://github.com/cursor/plugins",
         "badge": "TypeScript",
-        "metric": "⭐ +214 today"
+        "metric": "⭐ +215 today"
       },
       {
         "category": "dev",
@@ -541,7 +541,7 @@
         "language": "C",
         "url": "https://github.com/nginx/nginx",
         "badge": "C",
-        "metric": "⭐ +131 today"
+        "metric": "⭐ +135 today"
       },
       {
         "category": "dev",
@@ -551,7 +551,7 @@
         "language": "C++",
         "url": "https://github.com/openvinotoolkit/openvino",
         "badge": "C++",
-        "metric": "⭐ +111 today"
+        "metric": "⭐ +113 today"
       },
       {
         "category": "dev",
@@ -561,7 +561,7 @@
         "language": "Python",
         "url": "https://github.com/mvanhorn/last30days-skill",
         "badge": "Python",
-        "metric": "⭐ +519 today"
+        "metric": "⭐ +513 today"
       },
       {
         "category": "dev",
@@ -582,7 +582,7 @@
         "description": "Trending AI Foundation Model (image-text-to-text)",
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
         "badge": "image-text-to-text",
-        "metric": "❤️ 6,600 likes • 📥 177,012 dls"
+        "metric": "❤️ 6,628 likes • 📥 177,012 dls"
       },
       {
         "category": "ai",
@@ -591,7 +591,7 @@
         "description": "Trending AI Foundation Model (image-text-to-text)",
         "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
         "badge": "image-text-to-text",
-        "metric": "❤️ 1,686 likes • 📥 3,621,301 dls"
+        "metric": "❤️ 1,695 likes • 📥 3,621,301 dls"
       },
       {
         "category": "ai",
@@ -600,7 +600,7 @@
         "description": "Trending AI Foundation Model (text-generation)",
         "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "badge": "text-generation",
-        "metric": "❤️ 733 likes • 📥 473,980 dls"
+        "metric": "❤️ 743 likes • 📥 473,980 dls"
       },
       {
         "category": "ai",
@@ -609,7 +609,7 @@
         "description": "Trending AI Foundation Model (AI Model)",
         "url": "https://huggingface.co/SulphurAI/Sulphur-3",
         "badge": "AI Model",
-        "metric": "❤️ 1,449 likes • 📥 759,937 dls"
+        "metric": "❤️ 1,461 likes • 📥 759,937 dls"
       },
       {
         "category": "ai",
@@ -618,7 +618,7 @@
         "description": "Trending AI Foundation Model (image-text-to-text)",
         "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
         "badge": "image-text-to-text",
-        "metric": "❤️ 1,103 likes • 📥 1,297,386 dls"
+        "metric": "❤️ 1,110 likes • 📥 1,297,386 dls"
       },
       {
         "category": "ai",
@@ -627,7 +627,7 @@
         "description": "Trending AI Foundation Model (audio-to-audio)",
         "url": "https://huggingface.co/inworld/voice-isolator",
         "badge": "audio-to-audio",
-        "metric": "❤️ 1,053 likes • 📥 22,810 dls"
+        "metric": "❤️ 1,056 likes • 📥 22,810 dls"
       },
       {
         "category": "ai",
@@ -636,7 +636,7 @@
         "description": "Trending AI Foundation Model (image-to-video)",
         "url": "https://huggingface.co/Lightricks/LTX-2.5",
         "badge": "image-to-video",
-        "metric": "❤️ 13,848 likes • 📥 3,088,512 dls"
+        "metric": "❤️ 13,864 likes • 📥 3,088,512 dls"
       },
       {
         "category": "ai",
@@ -645,7 +645,7 @@
         "description": "Trending AI Foundation Model (image-to-text)",
         "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
         "badge": "image-to-text",
-        "metric": "❤️ 406 likes • 📥 9,982 dls"
+        "metric": "❤️ 414 likes • 📥 9,982 dls"
       },
       {
         "category": "ai",
@@ -654,7 +654,7 @@
         "description": "Trending AI Foundation Model (text-generation)",
         "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
         "badge": "text-generation",
-        "metric": "❤️ 363 likes • 📥 97,896 dls"
+        "metric": "❤️ 370 likes • 📥 97,896 dls"
       },
       {
         "category": "ai",
@@ -663,7 +663,7 @@
         "description": "Trending AI Foundation Model (text-to-image)",
         "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
         "badge": "text-to-image",
-        "metric": "❤️ 388 likes • 📥 2,042 dls"
+        "metric": "❤️ 395 likes • 📥 2,042 dls"
       },
       {
         "category": "ai",
@@ -672,7 +672,7 @@
         "description": "Trending AI Foundation Model (image-to-image)",
         "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
         "badge": "image-to-image",
-        "metric": "❤️ 277 likes • 📥 974 dls"
+        "metric": "❤️ 298 likes • 📥 974 dls"
       },
       {
         "category": "ai",
@@ -681,7 +681,7 @@
         "description": "Trending AI Foundation Model (depth-estimation)",
         "url": "https://huggingface.co/apple/DepthPro2",
         "badge": "depth-estimation",
-        "metric": "❤️ 1,392 likes • 📥 0 dls"
+        "metric": "❤️ 1,395 likes • 📥 0 dls"
       },
       {
         "category": "ai",
@@ -768,56 +768,20 @@
       {
         "category": "social",
         "source": "Fediverse / Mastodon",
-        "title": "Ride a Tesla and experience 0-60 in just 700,000 additional child deaths per year.Read what NY Times Columnist Nicholas Kristof found in Sou...",
-        "author": "@randahl",
-        "url": "https://mastodon.social/@randahl/117695910011637142",
+        "title": "Billionaire Musk let Iran use Starlink to retaliate against the USA.Billionaire Huang exposed the USA&#39;s security to Chinese spying.Billi...",
+        "author": "@QasimRashid",
+        "url": "https://mastodon.social/@QasimRashid/117697794888102232",
         "badge": "Viral Post",
-        "metric": "❤️ 145 • 🔁 158"
+        "metric": "❤️ 50 • 🔁 57"
       },
       {
         "category": "social",
         "source": "Fediverse / Mastodon",
-        "title": "in the age of agentic desktop, we are proud to announce that we're going to do absolutely nothing because agentic desktop is garbage for ass...",
-        "author": "@chimera",
-        "url": "https://gts.chimera-linux.org/@chimera/statuses/01M8HWSZVGHCR526C0FNCZCG3N",
+        "title": "The Trump family’s crypto company is borrowing its own stablecoin against its own token from a platform built by its own adviser at 30% inte...",
+        "author": "@molly0xfff",
+        "url": "https://hachyderm.io/@molly0xfff/117697234030689445",
         "badge": "Viral Post",
-        "metric": "❤️ 47 • 🔁 191"
-      },
-      {
-        "category": "social",
-        "source": "Fediverse / Mastodon",
-        "title": "It&#39;s hard to write calmly about this. While the physics are against orbital AI datacenters being viable, one country self-assigning its ...",
-        "author": "@JulianOliver",
-        "url": "https://mastodon.social/@JulianOliver/117696096019652708",
-        "badge": "Viral Post",
-        "metric": "❤️ 82 • 🔁 98"
-      },
-      {
-        "category": "social",
-        "source": "Fediverse / Mastodon",
-        "title": "Here&#39;s my little companion and adventurer-to-be ... she will be coming home with me on December 19th. I&#39;ve named her Winter Solstice...",
-        "author": "@2ruth",
-        "url": "https://mastodon.social/@2ruth/117696242743113249",
-        "badge": "Viral Post",
-        "metric": "❤️ 94 • 🔁 37"
-      },
-      {
-        "category": "social",
-        "source": "Fediverse / Mastodon",
-        "title": "Please for the love of God if you run an event or know someone who does, STOP MAKING INSTAGRAM OR FACEBOOK THE ONLY PLACES THE EVENT DETAILS...",
-        "author": "@Elizafox",
-        "url": "https://social.treehouse.systems/@Elizafox/117696002141727773",
-        "badge": "Viral Post",
-        "metric": "❤️ 194 • 🔁 138"
-      },
-      {
-        "category": "social",
-        "source": "Fediverse / Mastodon",
-        "title": "Four years or so ago my grandkids recommended Mastodon to me. A virtual community at the intersection of tech, science, art and information ...",
-        "author": "@NorcalGma2",
-        "url": "https://sfba.social/@NorcalGma2/117695595047512805",
-        "badge": "Viral Post",
-        "metric": "❤️ 526 • 🔁 188"
+        "metric": "❤️ 132 • 🔁 139"
       },
       {
         "category": "social",
@@ -826,16 +790,43 @@
         "author": "@redsad",
         "url": "https://ohai.social/@redsad/117696406432925666",
         "badge": "Viral Post",
-        "metric": "❤️ 89 • 🔁 74"
+        "metric": "❤️ 700 • 🔁 393"
       },
       {
         "category": "social",
         "source": "Fediverse / Mastodon",
-        "title": "Can we stop using “blacklisted” and “whitelisted”, y’all? The connotations are pretty shitty.Use “deny-list” and “allow-list”. I promise nob...",
-        "author": "@drahardja",
-        "url": "https://sfba.social/@drahardja/117696284862609593",
+        "title": "We're dealing with a huge shortage of disk space at Internet Archive and I think the next set of materials I'm going to have to talk with pe...",
+        "author": "@textfiles",
+        "url": "https://mastodon.archive.org/@textfiles/117696816188515156",
         "badge": "Viral Post",
-        "metric": "❤️ 93 • 🔁 95"
+        "metric": "❤️ 324 • 🔁 183"
+      },
+      {
+        "category": "social",
+        "source": "Fediverse / Mastodon",
+        "title": "Please for the love of God if you run an event or know someone who does, STOP MAKING INSTAGRAM OR FACEBOOK THE ONLY PLACES THE EVENT DETAILS...",
+        "author": "@Elizafox",
+        "url": "https://social.treehouse.systems/@Elizafox/117696002141727773",
+        "badge": "Viral Post",
+        "metric": "❤️ 881 • 🔁 552"
+      },
+      {
+        "category": "social",
+        "source": "Fediverse / Mastodon",
+        "title": "When my toothbrush detects that it's time to replace the head, it lights up a big ol' fuck-you-orange LED that is always in your line of sig...",
+        "author": "@alice",
+        "url": "https://lgbtqia.space/@alice/117697011885531846",
+        "badge": "Viral Post",
+        "metric": "❤️ 242 • 🔁 110"
+      },
+      {
+        "category": "social",
+        "source": "Fediverse / Mastodon",
+        "title": "The existence of strongly typed and stringly typed programming languages implies somewhere there is a strangely typed programming language",
+        "author": "@mcc",
+        "url": "https://mastodon.social/@mcc/117697806002722419",
+        "badge": "Viral Post",
+        "metric": "❤️ 35 • 🔁 11"
       },
       {
         "category": "social",
@@ -844,7 +835,7 @@
         "description": "Almost 10,000 women and girls who took part in nationwide protests in October give testimony about disrupted menstrual c",
         "url": "https://www.theguardian.com/global-development/2026/nov/27/thousands-of-girls-and-women-report-bleeding-and-miscarriages-after-french-police-use-of-teargas",
         "badge": "Shared Link",
-        "metric": "🔥 220 shares"
+        "metric": "🔥 2 shares"
       },
       {
         "category": "social",
@@ -853,7 +844,7 @@
         "description": "In South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.",
         "url": "https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html",
         "badge": "Shared Link",
-        "metric": "🔥 245 shares"
+        "metric": "🔥 40 shares"
       },
       {
         "category": "social",
@@ -862,7 +853,16 @@
         "description": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas",
         "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
         "badge": "Shared Link",
-        "metric": "🔥 200 shares"
+        "metric": "🔥 10 shares"
+      },
+      {
+        "category": "social",
+        "source": "Mastodon Viral News",
+        "title": "Trump’s crypto company scrambles to save a loan backed by its own token",
+        "description": "To save a loan backed by its own token, World Liberty sold its ETH at a loss and borrowed its own stablecoin — raising q",
+        "url": "https://www.citationneeded.news/world-liberty-dolomite-loan/",
+        "badge": "Shared Link",
+        "metric": "🔥 153 shares"
       },
       {
         "category": "social",
@@ -871,7 +871,7 @@
         "description": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies",
         "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
         "badge": "Shared Link",
-        "metric": "🔥 194 shares"
+        "metric": "🔥 14 shares"
       },
       {
         "category": "social",
@@ -880,16 +880,7 @@
         "description": "Satellites burning up in the atmosphere could soon release more material than meteorites, threatening the ozone layer.",
         "url": "https://theconversation.com/spacex-plans-to-launch-a-million-new-satellites-but-their-environmental-impact-has-barely-been-assessed-297767",
         "badge": "Shared Link",
-        "metric": "🔥 137 shares"
-      },
-      {
-        "category": "social",
-        "source": "Mastodon Viral News",
-        "title": "The explosion of extreme wealth is the major problem of our time",
-        "description": "At this pivotal moment in American history, let us move forward together to take on and defeat a powerful, greedy and co",
-        "url": "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time",
-        "badge": "Shared Link",
-        "metric": "🔥 397 shares"
+        "metric": "🔥 4 shares"
       }
     ],
     "finance": [
@@ -897,25 +888,12 @@
         "category": "finance",
         "source": "CoinGecko Trending",
         "title": "World Liberty Financial (WLFI)",
-        "rank": 92,
+        "rank": 90,
         "url": "https://www.coingecko.com/en/coins/world-liberty-financial",
-        "badge": "Rank #92",
-        "metric": "💎 24h: -53.5% • Sentiment: 10 (Extreme Fear)",
+        "badge": "Rank #90",
+        "metric": "💎 24h: -23.0% • Sentiment: 11 (Extreme Fear)",
         "fng": {
-          "value": "10",
-          "sentiment": "Extreme Fear"
-        }
-      },
-      {
-        "category": "finance",
-        "source": "CoinGecko Trending",
-        "title": "Zylo Ecosystem (ZYLO)",
-        "rank": 708,
-        "url": "https://www.coingecko.com/en/coins/zylo-ecosystem",
-        "badge": "Rank #708",
-        "metric": "💎 24h: -0.1% • Sentiment: 10 (Extreme Fear)",
-        "fng": {
-          "value": "10",
+          "value": "11",
           "sentiment": "Extreme Fear"
         }
       },
@@ -926,9 +904,22 @@
         "rank": 146,
         "url": "https://www.coingecko.com/en/coins/official-trump",
         "badge": "Rank #146",
-        "metric": "💎 24h: -14.2% • Sentiment: 10 (Extreme Fear)",
+        "metric": "💎 24h: -4.6% • Sentiment: 11 (Extreme Fear)",
         "fng": {
-          "value": "10",
+          "value": "11",
+          "sentiment": "Extreme Fear"
+        }
+      },
+      {
+        "category": "finance",
+        "source": "CoinGecko Trending",
+        "title": "Bitcoin (BTC)",
+        "rank": 1,
+        "url": "https://www.coingecko.com/en/coins/bitcoin",
+        "badge": "Rank #1",
+        "metric": "💎 24h: -0.6% • Sentiment: 11 (Extreme Fear)",
+        "fng": {
+          "value": "11",
           "sentiment": "Extreme Fear"
         }
       },
@@ -939,22 +930,35 @@
         "rank": 32,
         "url": "https://www.coingecko.com/en/coins/usd1-wlfi",
         "badge": "Rank #32",
-        "metric": "💎 24h: -0.2% • Sentiment: 10 (Extreme Fear)",
+        "metric": "💎 24h: +0.1% • Sentiment: 11 (Extreme Fear)",
         "fng": {
-          "value": "10",
+          "value": "11",
           "sentiment": "Extreme Fear"
         }
       },
       {
         "category": "finance",
         "source": "CoinGecko Trending",
-        "title": "Bittensor (TAO)",
-        "rank": 38,
-        "url": "https://www.coingecko.com/en/coins/bittensor",
-        "badge": "Rank #38",
-        "metric": "💎 24h: -2.3% • Sentiment: 10 (Extreme Fear)",
+        "title": "Hyperliquid (HYPE)",
+        "rank": 10,
+        "url": "https://www.coingecko.com/en/coins/hyperliquid",
+        "badge": "Rank #10",
+        "metric": "💎 24h: -1.7% • Sentiment: 11 (Extreme Fear)",
         "fng": {
-          "value": "10",
+          "value": "11",
+          "sentiment": "Extreme Fear"
+        }
+      },
+      {
+        "category": "finance",
+        "source": "CoinGecko Trending",
+        "title": "Solana (SOL)",
+        "rank": 7,
+        "url": "https://www.coingecko.com/en/coins/solana",
+        "badge": "Rank #7",
+        "metric": "💎 24h: -1.2% • Sentiment: 11 (Extreme Fear)",
+        "fng": {
+          "value": "11",
           "sentiment": "Extreme Fear"
         }
       },
@@ -965,35 +969,22 @@
         "rank": 131,
         "url": "https://www.coingecko.com/en/coins/pudgy-penguins",
         "badge": "Rank #131",
-        "metric": "💎 24h: -3.3% • Sentiment: 10 (Extreme Fear)",
+        "metric": "💎 24h: -2.1% • Sentiment: 11 (Extreme Fear)",
         "fng": {
-          "value": "10",
+          "value": "11",
           "sentiment": "Extreme Fear"
         }
       },
       {
         "category": "finance",
         "source": "CoinGecko Trending",
-        "title": "Aero (AERO)",
-        "rank": 124,
-        "url": "https://www.coingecko.com/en/coins/aero",
-        "badge": "Rank #124",
-        "metric": "💎 24h: -2.7% • Sentiment: 10 (Extreme Fear)",
+        "title": "Zcash (ZEC)",
+        "rank": 11,
+        "url": "https://www.coingecko.com/en/coins/zcash",
+        "badge": "Rank #11",
+        "metric": "💎 24h: -2.2% • Sentiment: 11 (Extreme Fear)",
         "fng": {
-          "value": "10",
-          "sentiment": "Extreme Fear"
-        }
-      },
-      {
-        "category": "finance",
-        "source": "CoinGecko Trending",
-        "title": "Pons (PONS)",
-        "rank": 308,
-        "url": "https://www.coingecko.com/en/coins/pons",
-        "badge": "Rank #308",
-        "metric": "💎 24h: +2.8% • Sentiment: 10 (Extreme Fear)",
-        "fng": {
-          "value": "10",
+          "value": "11",
           "sentiment": "Extreme Fear"
         }
       }
@@ -1011,8 +1002,8 @@
       {
         "category": "global",
         "source": "BBC World News",
-        "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
-        "description": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+        "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+        "description": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
         "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
         "badge": "Breaking News",
         "metric": "🌐 World Headline"
@@ -1029,6 +1020,15 @@
       {
         "category": "global",
         "source": "BBC World News",
+        "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
+        "description": "The disgraced former newsreader denies his Observer interview is part of a campaign to rehab his image.",
+        "url": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
+        "badge": "Breaking News",
+        "metric": "🌐 World Headline"
+      },
+      {
+        "category": "global",
+        "source": "BBC World News",
         "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
         "description": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?",
         "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
@@ -1038,191 +1038,182 @@
       {
         "category": "global",
         "source": "BBC World News",
-        "title": "Argentina's bid to stop Falklands oil drilling rejected",
-        "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-        "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+        "title": "Pupils to learn financial literacy and how to spot misinformation",
+        "description": "The national curriculum overhaul will also see compulsory citizenship lessons for primary school pupils.",
+        "url": "https://www.bbc.co.uk/news/articles/cjr4gqwv21n3o?at_medium=RSS&at_campaign=rss",
         "badge": "Breaking News",
         "metric": "🌐 World Headline"
       },
       {
         "category": "global",
         "source": "BBC World News",
-        "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-        "description": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-        "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+        "title": "Ministers consider new funding to support terror victims",
+        "description": "The PM has promised to improve financial support offered to victims, with a new compensation scheme as one option.",
+        "url": "https://www.bbc.co.uk/news/articles/cmrlgzx8dw3jo?at_medium=RSS&at_campaign=rss",
         "badge": "Breaking News",
         "metric": "🌐 World Headline"
       },
       {
         "category": "global",
         "source": "BBC World News",
-        "title": "'I don't know what I'd do without it': Is this the end for Poundland?",
-        "description": "With baskets loaded full of bargains, shoppers at the much-loved chain tell the BBC the high street doesn't need more empty shops.",
-        "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+        "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
+        "description": "The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex.",
+        "url": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
         "badge": "Breaking News",
         "metric": "🌐 World Headline"
       },
       {
         "category": "global",
         "source": "BBC World News",
-        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-        "description": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+        "title": "The backlash over 'fake' assistance dogs",
+        "description": "More people are using medical assistance dogs - but it's creating tensions",
+        "url": "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o?at_medium=RSS&at_campaign=rss",
         "badge": "Breaking News",
         "metric": "🌐 World Headline"
       },
       {
         "category": "global",
         "source": "BBC World News",
-        "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-        "description": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-        "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-        "badge": "Breaking News",
-        "metric": "🌐 World Headline"
-      },
-      {
-        "category": "global",
-        "source": "BBC World News",
-        "title": "Carly Rae Jepsen's viral hit proves what fans knew all along",
-        "description": "The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost.",
-        "url": "https://www.bbc.co.uk/news/articles/cq3dgp88p744o?at_medium=RSS&at_campaign=rss",
+        "title": "The Christmas menu 2026 makeover: From picky bits to pistachio tiramisu",
+        "description": "Vol-au-vents are back, tiramisu is rivalling trifle and lobster is no longer reserved for special occasions. From nostalgic party food to affordable luxury ingredients, these are the festive food trends shaping Christmas celebrations this year",
+        "url": "https://www.bbc.co.uk/food/articles/cxe89zqpepvvo?at_medium=RSS&at_campaign=rss",
         "badge": "Breaking News",
         "metric": "🌐 World Headline"
       },
       {
         "category": "global",
         "source": "Wikipedia Top",
-        "title": "Joe Milton",
-        "views": 385182,
-        "url": "https://en.wikipedia.org/wiki/Joe_Milton",
+        "title": "Bronson Reed",
+        "views": 705423,
+        "url": "https://en.wikipedia.org/wiki/Bronson_Reed",
         "badge": "Knowledge Spike",
-        "metric": "👁️ 385,182 views"
+        "metric": "👁️ 705,423 views"
       },
       {
         "category": "global",
         "source": "Wikipedia Top",
-        "title": ".xxx",
-        "views": 249819,
-        "url": "https://en.wikipedia.org/wiki/.xxx",
+        "title": "Archaic smile",
+        "views": 262694,
+        "url": "https://en.wikipedia.org/wiki/Archaic_smile",
         "badge": "Knowledge Spike",
-        "metric": "👁️ 249,819 views"
+        "metric": "👁️ 262,694 views"
       },
       {
         "category": "global",
         "source": "Wikipedia Top",
         "title": "Ramayana: Part 1",
-        "views": 229774,
+        "views": 248713,
         "url": "https://en.wikipedia.org/wiki/Ramayana:_Part_1",
         "badge": "Knowledge Spike",
-        "metric": "👁️ 229,774 views"
+        "metric": "👁️ 248,713 views"
       },
       {
         "category": "global",
         "source": "Wikipedia Top",
-        "title": "Deaths in 2026",
-        "views": 127653,
-        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+        "title": ".xxx",
+        "views": 237541,
+        "url": "https://en.wikipedia.org/wiki/.xxx",
         "badge": "Knowledge Spike",
-        "metric": "👁️ 127,653 views"
+        "metric": "👁️ 237,541 views"
       },
       {
         "category": "global",
         "source": "Wikipedia Top",
-        "title": "Mason Rudolph (American football)",
-        "views": 117924,
-        "url": "https://en.wikipedia.org/wiki/Mason_Rudolph_(American_football)",
+        "title": "P. J. Gallagher (comedian)",
+        "views": 156034,
+        "url": "https://en.wikipedia.org/wiki/P._J._Gallagher_(comedian)",
         "badge": "Knowledge Spike",
-        "metric": "👁️ 117,924 views"
+        "metric": "👁️ 156,034 views"
       },
       {
         "category": "global",
         "source": "Wikipedia Top",
         "title": "Elizabeth Holmes",
-        "views": 117706,
+        "views": 147420,
         "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
         "badge": "Knowledge Spike",
-        "metric": "👁️ 117,706 views"
+        "metric": "👁️ 147,420 views"
+      },
+      {
+        "category": "global",
+        "source": "Wikipedia Top",
+        "title": "Survivor Series: WarGames (2026)",
+        "views": 142922,
+        "url": "https://en.wikipedia.org/wiki/Survivor_Series:_WarGames_(2026)",
+        "badge": "Knowledge Spike",
+        "metric": "👁️ 142,922 views"
       },
       {
         "category": "global",
         "source": "Wikipedia Top",
         "title": "List of highest-grossing Indian films",
-        "views": 116885,
+        "views": 140754,
         "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
         "badge": "Knowledge Spike",
-        "metric": "👁️ 116,885 views"
+        "metric": "👁️ 140,754 views"
+      },
+      {
+        "category": "global",
+        "source": "Wikipedia Top",
+        "title": "Jess Wilson",
+        "views": 140649,
+        "url": "https://en.wikipedia.org/wiki/Jess_Wilson",
+        "badge": "Knowledge Spike",
+        "metric": "👁️ 140,649 views"
+      },
+      {
+        "category": "global",
+        "source": "Wikipedia Top",
+        "title": "Deaths in 2026",
+        "views": 132283,
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+        "badge": "Knowledge Spike",
+        "metric": "👁️ 132,283 views"
       },
       {
         "category": "global",
         "source": "Wikipedia Top",
         "title": "Ansel Adams",
-        "views": 111201,
+        "views": 131013,
         "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
         "badge": "Knowledge Spike",
-        "metric": "👁️ 111,201 views"
-      },
-      {
-        "category": "global",
-        "source": "Wikipedia Top",
-        "title": "Aaron Rodgers",
-        "views": 110558,
-        "url": "https://en.wikipedia.org/wiki/Aaron_Rodgers",
-        "badge": "Knowledge Spike",
-        "metric": "👁️ 110,558 views"
-      },
-      {
-        "category": "global",
-        "source": "Wikipedia Top",
-        "title": "Grand Theft Auto VI",
-        "views": 109088,
-        "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
-        "badge": "Knowledge Spike",
-        "metric": "👁️ 109,088 views"
+        "metric": "👁️ 131,013 views"
       },
       {
         "category": "global",
         "source": "Wikipedia Top",
         "title": "The Hunger Games: Sunrise on the Reaping",
-        "views": 96530,
+        "views": 112349,
         "url": "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping",
         "badge": "Knowledge Spike",
-        "metric": "👁️ 96,530 views"
+        "metric": "👁️ 112,349 views"
       },
       {
         "category": "global",
         "source": "Wikipedia Top",
         "title": "You Can See Everything",
-        "views": 96240,
+        "views": 110356,
         "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything",
         "badge": "Knowledge Spike",
-        "metric": "👁️ 96,240 views"
+        "metric": "👁️ 110,356 views"
       },
       {
         "category": "global",
         "source": "Wikipedia Top",
-        "title": "Marc Márquez",
-        "views": 86276,
-        "url": "https://en.wikipedia.org/wiki/Marc_Márquez",
+        "title": "2026 Victorian state election",
+        "views": 106115,
+        "url": "https://en.wikipedia.org/wiki/2026_Victorian_state_election",
         "badge": "Knowledge Spike",
-        "metric": "👁️ 86,276 views"
+        "metric": "👁️ 106,115 views"
       },
       {
         "category": "global",
         "source": "Wikipedia Top",
-        "title": "Mike McCarthy",
-        "views": 84922,
-        "url": "https://en.wikipedia.org/wiki/Mike_McCarthy",
+        "title": "The Feeling of Power",
+        "views": 104480,
+        "url": "https://en.wikipedia.org/wiki/The_Feeling_of_Power",
         "badge": "Knowledge Spike",
-        "metric": "👁️ 84,922 views"
-      },
-      {
-        "category": "global",
-        "source": "Wikipedia Top",
-        "title": "Alice Walker",
-        "views": 84827,
-        "url": "https://en.wikipedia.org/wiki/Alice_Walker",
-        "badge": "Knowledge Spike",
-        "metric": "👁️ 84,827 views"
+        "metric": "👁️ 104,480 views"
       }
     ]
   },
@@ -1230,17 +1221,47 @@
     {
       "category": "search",
       "source": "Google Trends (US)",
-      "title": "nashville vs cincinnati",
-      "traffic": "2000+",
+      "title": "emma stone",
+      "traffic": "500+",
       "snippet": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "badge": "Search Spike",
-      "metric": "🔥 2000+ searches"
+      "metric": "🔥 500+ searches"
     },
     {
       "category": "search",
       "source": "Google Trends (US)",
-      "title": "carson benge",
+      "title": "john wick",
+      "traffic": "500+",
+      "snippet": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "badge": "Search Spike",
+      "metric": "🔥 500+ searches"
+    },
+    {
+      "category": "search",
+      "source": "Google Trends (US)",
+      "title": "winter storm warning",
+      "traffic": "5000+",
+      "snippet": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "badge": "Search Spike",
+      "metric": "🔥 5000+ searches"
+    },
+    {
+      "category": "search",
+      "source": "Google Trends (US)",
+      "title": "club america",
+      "traffic": "5000+",
+      "snippet": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "badge": "Search Spike",
+      "metric": "🔥 5000+ searches"
+    },
+    {
+      "category": "search",
+      "source": "Google Trends (US)",
+      "title": "druski",
       "traffic": "1000+",
       "snippet": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
@@ -1250,27 +1271,7 @@
     {
       "category": "search",
       "source": "Google Trends (US)",
-      "title": "rocco becht",
-      "traffic": "500+",
-      "snippet": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "badge": "Search Spike",
-      "metric": "🔥 500+ searches"
-    },
-    {
-      "category": "search",
-      "source": "Google Trends (US)",
-      "title": "acc championship game",
-      "traffic": "500+",
-      "snippet": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "badge": "Search Spike",
-      "metric": "🔥 500+ searches"
-    },
-    {
-      "category": "search",
-      "source": "Google Trends (US)",
-      "title": "wendell carter jr",
+      "title": "jim mora",
       "traffic": "200+",
       "snippet": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
@@ -1280,17 +1281,17 @@
     {
       "category": "search",
       "source": "Google Trends (US)",
-      "title": "mexico women's national football team",
-      "traffic": "200+",
+      "title": "college football standings oregon",
+      "traffic": "20000+",
       "snippet": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "badge": "Search Spike",
-      "metric": "🔥 200+ searches"
+      "metric": "🔥 20000+ searches"
     },
     {
       "category": "search",
       "source": "Google Trends (US)",
-      "title": "san diego st vs washington st",
+      "title": "america fc",
       "traffic": "2000+",
       "snippet": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
@@ -1300,17 +1301,17 @@
     {
       "category": "search",
       "source": "Google Trends (US)",
-      "title": "furman basketball",
-      "traffic": "200+",
+      "title": "dj lagway",
+      "traffic": "1000+",
       "snippet": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "badge": "Search Spike",
-      "metric": "🔥 200+ searches"
+      "metric": "🔥 1000+ searches"
     },
     {
       "category": "search",
       "source": "Google Trends (US)",
-      "title": "concacaf w championship",
+      "title": "kevin love",
       "traffic": "500+",
       "snippet": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
@@ -1319,18 +1320,8 @@
     },
     {
       "category": "search",
-      "source": "Google Trends (US)",
-      "title": "kansas vs oklahoma st",
-      "traffic": "10000+",
-      "snippet": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "badge": "Search Spike",
-      "metric": "🔥 10000+ searches"
-    },
-    {
-      "category": "search",
       "source": "Google Trends (GB)",
-      "title": "peter schmeichel",
+      "title": "mike love",
       "traffic": "200+",
       "snippet": "",
       "url": "https://trends.google.com/trending/rss?geo=GB",
@@ -1340,37 +1331,7 @@
     {
       "category": "search",
       "source": "Google Trends (GB)",
-      "title": "jordan vucenic",
-      "traffic": "500+",
-      "snippet": "",
-      "url": "https://trends.google.com/trending/rss?geo=GB",
-      "badge": "Search Spike",
-      "metric": "🔥 500+ searches"
-    },
-    {
-      "category": "search",
-      "source": "Google Trends (GB)",
-      "title": "akash deep",
-      "traffic": "2000+",
-      "snippet": "",
-      "url": "https://trends.google.com/trending/rss?geo=GB",
-      "badge": "Search Spike",
-      "metric": "🔥 2000+ searches"
-    },
-    {
-      "category": "search",
-      "source": "Google Trends (GB)",
-      "title": "dar e nijaat",
-      "traffic": "200+",
-      "snippet": "",
-      "url": "https://trends.google.com/trending/rss?geo=GB",
-      "badge": "Search Spike",
-      "metric": "🔥 200+ searches"
-    },
-    {
-      "category": "search",
-      "source": "Google Trends (GB)",
-      "title": "dar e nijaat episode 35",
+      "title": "regatul unit",
       "traffic": "100+",
       "snippet": "",
       "url": "https://trends.google.com/trending/rss?geo=GB",
@@ -1380,7 +1341,47 @@
     {
       "category": "search",
       "source": "Google Trends (GB)",
-      "title": "helen flanagan",
+      "title": "raf lakenheath",
+      "traffic": "10000+",
+      "snippet": "",
+      "url": "https://trends.google.com/trending/rss?geo=GB",
+      "badge": "Search Spike",
+      "metric": "🔥 10000+ searches"
+    },
+    {
+      "category": "search",
+      "source": "Google Trends (GB)",
+      "title": "kelly osbourne",
+      "traffic": "1000+",
+      "snippet": "",
+      "url": "https://trends.google.com/trending/rss?geo=GB",
+      "badge": "Search Spike",
+      "metric": "🔥 1000+ searches"
+    },
+    {
+      "category": "search",
+      "source": "Google Trends (GB)",
+      "title": "prince harry, duke of sussex",
+      "traffic": "2000+",
+      "snippet": "",
+      "url": "https://trends.google.com/trending/rss?geo=GB",
+      "badge": "Search Spike",
+      "metric": "🔥 2000+ searches"
+    },
+    {
+      "category": "search",
+      "source": "Google Trends (GB)",
+      "title": "i",
+      "traffic": "100+",
+      "snippet": "",
+      "url": "https://trends.google.com/trending/rss?geo=GB",
+      "badge": "Search Spike",
+      "metric": "🔥 100+ searches"
+    },
+    {
+      "category": "search",
+      "source": "Google Trends (GB)",
+      "title": "restaurant",
       "traffic": "500+",
       "snippet": "",
       "url": "https://trends.google.com/trending/rss?geo=GB",
@@ -1390,7 +1391,7 @@
     {
       "category": "search",
       "source": "Google Trends (GB)",
-      "title": "daniel farke",
+      "title": "xbox game pass",
       "traffic": "500+",
       "snippet": "",
       "url": "https://trends.google.com/trending/rss?geo=GB",
@@ -1400,197 +1401,187 @@
     {
       "category": "search",
       "source": "Google Trends (GB)",
-      "title": "angela rippon",
-      "traffic": "500+",
+      "title": "bbc strictly come dancing",
+      "traffic": "20000+",
       "snippet": "",
       "url": "https://trends.google.com/trending/rss?geo=GB",
       "badge": "Search Spike",
-      "metric": "🔥 500+ searches"
+      "metric": "🔥 20000+ searches"
     },
     {
       "category": "search",
       "source": "Google Trends (GB)",
-      "title": "calvert lewin",
-      "traffic": "200+",
+      "title": "super el niño",
+      "traffic": "2000+",
       "snippet": "",
       "url": "https://trends.google.com/trending/rss?geo=GB",
       "badge": "Search Spike",
-      "metric": "🔥 200+ searches"
-    },
-    {
-      "category": "search",
-      "source": "Google Trends (GB)",
-      "title": "denzel washington",
-      "traffic": "200+",
-      "snippet": "",
-      "url": "https://trends.google.com/trending/rss?geo=GB",
-      "badge": "Search Spike",
-      "metric": "🔥 200+ searches"
-    },
-    {
-      "category": "tech",
-      "source": "Hacker News",
-      "title": "Farewell",
-      "author": "nolist_policy",
-      "points": 979,
-      "comments": 394,
-      "url": "https://github.com/p-e-w/heretic/issues/601",
-      "badge": "Front Page",
-      "metric": "▲ 979 pts • 💬 394 comments"
+      "metric": "🔥 2000+ searches"
     },
     {
       "category": "tech",
       "source": "Hacker News",
       "title": "Audible removes download option for purchased audiobooks",
       "author": "DeepLogin",
-      "points": 966,
-      "comments": 396,
+      "points": 1254,
+      "comments": 467,
       "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
       "badge": "Front Page",
-      "metric": "▲ 966 pts • 💬 396 comments"
+      "metric": "▲ 1,254 pts • 💬 467 comments"
+    },
+    {
+      "category": "tech",
+      "source": "Hacker News",
+      "title": "Farewell",
+      "author": "nolist_policy",
+      "points": 1090,
+      "comments": 425,
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "badge": "Front Page",
+      "metric": "▲ 1,090 pts • 💬 425 comments"
     },
     {
       "category": "tech",
       "source": "Hacker News",
       "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
       "author": "abedelez",
-      "points": 877,
-      "comments": 327,
+      "points": 950,
+      "comments": 368,
       "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "badge": "Front Page",
-      "metric": "▲ 877 pts • 💬 327 comments"
-    },
-    {
-      "category": "tech",
-      "source": "Hacker News",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "author": "ComputedCamp995",
-      "points": 588,
-      "comments": 201,
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "badge": "Front Page",
-      "metric": "▲ 588 pts • 💬 201 comments"
-    },
-    {
-      "category": "tech",
-      "source": "Hacker News",
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "author": "nreece",
-      "points": 567,
-      "comments": 155,
-      "url": "https://unkernel.dev",
-      "badge": "Front Page",
-      "metric": "▲ 567 pts • 💬 155 comments"
-    },
-    {
-      "category": "tech",
-      "source": "Hacker News",
-      "title": "Moratorium",
-      "author": "ultraficial",
-      "points": 534,
-      "comments": 362,
-      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-      "badge": "Front Page",
-      "metric": "▲ 534 pts • 💬 362 comments"
+      "metric": "▲ 950 pts • 💬 368 comments"
     },
     {
       "category": "tech",
       "source": "Hacker News",
       "title": "Silently degrading the model's capabilities is sabotage",
       "author": "tosh",
-      "points": 533,
-      "comments": 206,
+      "points": 747,
+      "comments": 302,
       "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
       "badge": "Front Page",
-      "metric": "▲ 533 pts • 💬 206 comments"
-    },
-    {
-      "category": "tech",
-      "source": "Hacker News",
-      "title": "Loom seamlessly combines weaving, knitting and braiding",
-      "author": "PaulHoule",
-      "points": 270,
-      "comments": 40,
-      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-      "badge": "Front Page",
-      "metric": "▲ 270 pts • 💬 40 comments"
-    },
-    {
-      "category": "tech",
-      "source": "Hacker News",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "author": "homarp",
-      "points": 242,
-      "comments": 75,
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "badge": "Front Page",
-      "metric": "▲ 242 pts • 💬 75 comments"
-    },
-    {
-      "category": "tech",
-      "source": "Hacker News",
-      "title": "Diablo II",
-      "author": "doppp",
-      "points": 231,
-      "comments": 90,
-      "url": "https://www.filfre.net/2026/11/diablo-ii/",
-      "badge": "Front Page",
-      "metric": "▲ 231 pts • 💬 90 comments"
-    },
-    {
-      "category": "tech",
-      "source": "Hacker News",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "author": "tombakerbuilds",
-      "points": 194,
-      "comments": 146,
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "badge": "Front Page",
-      "metric": "▲ 194 pts • 💬 146 comments"
+      "metric": "▲ 747 pts • 💬 302 comments"
     },
     {
       "category": "tech",
       "source": "Hacker News",
       "title": "Show HN: I made a tiny live replica of SFO",
       "author": "eiiot",
-      "points": 181,
-      "comments": 65,
+      "points": 373,
+      "comments": 117,
       "url": "https://tinysfo.com/",
       "badge": "Front Page",
-      "metric": "▲ 181 pts • 💬 65 comments"
+      "metric": "▲ 373 pts • 💬 117 comments"
+    },
+    {
+      "category": "tech",
+      "source": "Hacker News",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "author": "tombakerbuilds",
+      "points": 348,
+      "comments": 204,
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "badge": "Front Page",
+      "metric": "▲ 348 pts • 💬 204 comments"
+    },
+    {
+      "category": "tech",
+      "source": "Hacker News",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "author": "homarp",
+      "points": 294,
+      "comments": 91,
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "badge": "Front Page",
+      "metric": "▲ 294 pts • 💬 91 comments"
+    },
+    {
+      "category": "tech",
+      "source": "Hacker News",
+      "title": "Diablo II",
+      "author": "doppp",
+      "points": 277,
+      "comments": 103,
+      "url": "https://www.filfre.net/2026/11/diablo-ii/",
+      "badge": "Front Page",
+      "metric": "▲ 277 pts • 💬 103 comments"
+    },
+    {
+      "category": "tech",
+      "source": "Hacker News",
+      "title": "PocketBase has moved off GitHub",
+      "author": "p2detar",
+      "points": 259,
+      "comments": 110,
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "badge": "Front Page",
+      "metric": "▲ 259 pts • 💬 110 comments"
+    },
+    {
+      "category": "tech",
+      "source": "Hacker News",
+      "title": "The importance of understanding what the fuck is going on",
+      "author": "notfried",
+      "points": 243,
+      "comments": 149,
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "badge": "Front Page",
+      "metric": "▲ 243 pts • 💬 149 comments"
     },
     {
       "category": "tech",
       "source": "Hacker News",
       "title": "Computer Disease (2020)",
       "author": "jvanderbot",
-      "points": 172,
-      "comments": 63,
+      "points": 225,
+      "comments": 85,
       "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
       "badge": "Front Page",
-      "metric": "▲ 172 pts • 💬 63 comments"
+      "metric": "▲ 225 pts • 💬 85 comments"
+    },
+    {
+      "category": "tech",
+      "source": "Hacker News",
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "author": "dboreham",
+      "points": 178,
+      "comments": 108,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "badge": "Front Page",
+      "metric": "▲ 178 pts • 💬 108 comments"
     },
     {
       "category": "tech",
       "source": "Hacker News",
       "title": "Physics Breakthrough Simulator",
       "author": "machinerychorus",
-      "points": 144,
-      "comments": 56,
+      "points": 171,
+      "comments": 66,
       "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
       "badge": "Front Page",
-      "metric": "▲ 144 pts • 💬 56 comments"
+      "metric": "▲ 171 pts • 💬 66 comments"
     },
     {
       "category": "tech",
       "source": "Hacker News",
-      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-      "author": "BaudouinVH",
-      "points": 144,
-      "comments": 53,
-      "url": "https://scriptor-pro.github.io/luciole-mono/",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "author": "ChrisArchitect",
+      "points": 123,
+      "comments": 29,
+      "url": "https://www.attentionshoppers.net/",
       "badge": "Front Page",
-      "metric": "▲ 144 pts • 💬 53 comments"
+      "metric": "▲ 123 pts • 💬 29 comments"
+    },
+    {
+      "category": "tech",
+      "source": "Hacker News",
+      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+      "author": "zdw",
+      "points": 98,
+      "comments": 36,
+      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+      "badge": "Front Page",
+      "metric": "▲ 98 pts • 💬 36 comments"
     },
     {
       "category": "dev",
@@ -1610,7 +1601,7 @@
       "language": "Python",
       "url": "https://github.com/jingyaogong/minimind",
       "badge": "Python",
-      "metric": "⭐ +391 today"
+      "metric": "⭐ +395 today"
     },
     {
       "category": "dev",
@@ -1620,7 +1611,7 @@
       "language": "TypeScript",
       "url": "https://github.com/cursor/plugins",
       "badge": "TypeScript",
-      "metric": "⭐ +214 today"
+      "metric": "⭐ +215 today"
     },
     {
       "category": "dev",
@@ -1640,7 +1631,7 @@
       "language": "C",
       "url": "https://github.com/nginx/nginx",
       "badge": "C",
-      "metric": "⭐ +131 today"
+      "metric": "⭐ +135 today"
     },
     {
       "category": "dev",
@@ -1650,7 +1641,7 @@
       "language": "C++",
       "url": "https://github.com/openvinotoolkit/openvino",
       "badge": "C++",
-      "metric": "⭐ +111 today"
+      "metric": "⭐ +113 today"
     },
     {
       "category": "dev",
@@ -1660,7 +1651,7 @@
       "language": "Python",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "badge": "Python",
-      "metric": "⭐ +519 today"
+      "metric": "⭐ +513 today"
     },
     {
       "category": "dev",
@@ -1679,7 +1670,7 @@
       "description": "Trending AI Foundation Model (image-text-to-text)",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "badge": "image-text-to-text",
-      "metric": "❤️ 6,600 likes • 📥 177,012 dls"
+      "metric": "❤️ 6,628 likes • 📥 177,012 dls"
     },
     {
       "category": "ai",
@@ -1688,7 +1679,7 @@
       "description": "Trending AI Foundation Model (image-text-to-text)",
       "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
       "badge": "image-text-to-text",
-      "metric": "❤️ 1,686 likes • 📥 3,621,301 dls"
+      "metric": "❤️ 1,695 likes • 📥 3,621,301 dls"
     },
     {
       "category": "ai",
@@ -1697,7 +1688,7 @@
       "description": "Trending AI Foundation Model (text-generation)",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "badge": "text-generation",
-      "metric": "❤️ 733 likes • 📥 473,980 dls"
+      "metric": "❤️ 743 likes • 📥 473,980 dls"
     },
     {
       "category": "ai",
@@ -1706,7 +1697,7 @@
       "description": "Trending AI Foundation Model (AI Model)",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3",
       "badge": "AI Model",
-      "metric": "❤️ 1,449 likes • 📥 759,937 dls"
+      "metric": "❤️ 1,461 likes • 📥 759,937 dls"
     },
     {
       "category": "ai",
@@ -1715,7 +1706,7 @@
       "description": "Trending AI Foundation Model (image-text-to-text)",
       "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
       "badge": "image-text-to-text",
-      "metric": "❤️ 1,103 likes • 📥 1,297,386 dls"
+      "metric": "❤️ 1,110 likes • 📥 1,297,386 dls"
     },
     {
       "category": "ai",
@@ -1724,7 +1715,7 @@
       "description": "Trending AI Foundation Model (audio-to-audio)",
       "url": "https://huggingface.co/inworld/voice-isolator",
       "badge": "audio-to-audio",
-      "metric": "❤️ 1,053 likes • 📥 22,810 dls"
+      "metric": "❤️ 1,056 likes • 📥 22,810 dls"
     },
     {
       "category": "ai",
@@ -1733,7 +1724,7 @@
       "description": "Trending AI Foundation Model (image-to-video)",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "badge": "image-to-video",
-      "metric": "❤️ 13,848 likes • 📥 3,088,512 dls"
+      "metric": "❤️ 13,864 likes • 📥 3,088,512 dls"
     },
     {
       "category": "ai",
@@ -1742,7 +1733,7 @@
       "description": "Trending AI Foundation Model (image-to-text)",
       "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
       "badge": "image-to-text",
-      "metric": "❤️ 406 likes • 📥 9,982 dls"
+      "metric": "❤️ 414 likes • 📥 9,982 dls"
     },
     {
       "category": "ai",
@@ -1751,7 +1742,7 @@
       "description": "Trending AI Foundation Model (text-generation)",
       "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
       "badge": "text-generation",
-      "metric": "❤️ 363 likes • 📥 97,896 dls"
+      "metric": "❤️ 370 likes • 📥 97,896 dls"
     },
     {
       "category": "ai",
@@ -1760,7 +1751,7 @@
       "description": "Trending AI Foundation Model (text-to-image)",
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
       "badge": "text-to-image",
-      "metric": "❤️ 388 likes • 📥 2,042 dls"
+      "metric": "❤️ 395 likes • 📥 2,042 dls"
     },
     {
       "category": "ai",
@@ -1769,7 +1760,7 @@
       "description": "Trending AI Foundation Model (image-to-image)",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
       "badge": "image-to-image",
-      "metric": "❤️ 277 likes • 📥 974 dls"
+      "metric": "❤️ 298 likes • 📥 974 dls"
     },
     {
       "category": "ai",
@@ -1778,7 +1769,7 @@
       "description": "Trending AI Foundation Model (depth-estimation)",
       "url": "https://huggingface.co/apple/DepthPro2",
       "badge": "depth-estimation",
-      "metric": "❤️ 1,392 likes • 📥 0 dls"
+      "metric": "❤️ 1,395 likes • 📥 0 dls"
     },
     {
       "category": "ai",
@@ -1864,25 +1855,12 @@
       "category": "finance",
       "source": "CoinGecko Trending",
       "title": "World Liberty Financial (WLFI)",
-      "rank": 92,
+      "rank": 90,
       "url": "https://www.coingecko.com/en/coins/world-liberty-financial",
-      "badge": "Rank #92",
-      "metric": "💎 24h: -53.5% • Sentiment: 10 (Extreme Fear)",
+      "badge": "Rank #90",
+      "metric": "💎 24h: -23.0% • Sentiment: 11 (Extreme Fear)",
       "fng": {
-        "value": "10",
-        "sentiment": "Extreme Fear"
-      }
-    },
-    {
-      "category": "finance",
-      "source": "CoinGecko Trending",
-      "title": "Zylo Ecosystem (ZYLO)",
-      "rank": 708,
-      "url": "https://www.coingecko.com/en/coins/zylo-ecosystem",
-      "badge": "Rank #708",
-      "metric": "💎 24h: -0.1% • Sentiment: 10 (Extreme Fear)",
-      "fng": {
-        "value": "10",
+        "value": "11",
         "sentiment": "Extreme Fear"
       }
     },
@@ -1893,9 +1871,22 @@
       "rank": 146,
       "url": "https://www.coingecko.com/en/coins/official-trump",
       "badge": "Rank #146",
-      "metric": "💎 24h: -14.2% • Sentiment: 10 (Extreme Fear)",
+      "metric": "💎 24h: -4.6% • Sentiment: 11 (Extreme Fear)",
       "fng": {
-        "value": "10",
+        "value": "11",
+        "sentiment": "Extreme Fear"
+      }
+    },
+    {
+      "category": "finance",
+      "source": "CoinGecko Trending",
+      "title": "Bitcoin (BTC)",
+      "rank": 1,
+      "url": "https://www.coingecko.com/en/coins/bitcoin",
+      "badge": "Rank #1",
+      "metric": "💎 24h: -0.6% • Sentiment: 11 (Extreme Fear)",
+      "fng": {
+        "value": "11",
         "sentiment": "Extreme Fear"
       }
     },
@@ -1906,22 +1897,35 @@
       "rank": 32,
       "url": "https://www.coingecko.com/en/coins/usd1-wlfi",
       "badge": "Rank #32",
-      "metric": "💎 24h: -0.2% • Sentiment: 10 (Extreme Fear)",
+      "metric": "💎 24h: +0.1% • Sentiment: 11 (Extreme Fear)",
       "fng": {
-        "value": "10",
+        "value": "11",
         "sentiment": "Extreme Fear"
       }
     },
     {
       "category": "finance",
       "source": "CoinGecko Trending",
-      "title": "Bittensor (TAO)",
-      "rank": 38,
-      "url": "https://www.coingecko.com/en/coins/bittensor",
-      "badge": "Rank #38",
-      "metric": "💎 24h: -2.3% • Sentiment: 10 (Extreme Fear)",
+      "title": "Hyperliquid (HYPE)",
+      "rank": 10,
+      "url": "https://www.coingecko.com/en/coins/hyperliquid",
+      "badge": "Rank #10",
+      "metric": "💎 24h: -1.7% • Sentiment: 11 (Extreme Fear)",
       "fng": {
-        "value": "10",
+        "value": "11",
+        "sentiment": "Extreme Fear"
+      }
+    },
+    {
+      "category": "finance",
+      "source": "CoinGecko Trending",
+      "title": "Solana (SOL)",
+      "rank": 7,
+      "url": "https://www.coingecko.com/en/coins/solana",
+      "badge": "Rank #7",
+      "metric": "💎 24h: -1.2% • Sentiment: 11 (Extreme Fear)",
+      "fng": {
+        "value": "11",
         "sentiment": "Extreme Fear"
       }
     },
@@ -1932,91 +1936,42 @@
       "rank": 131,
       "url": "https://www.coingecko.com/en/coins/pudgy-penguins",
       "badge": "Rank #131",
-      "metric": "💎 24h: -3.3% • Sentiment: 10 (Extreme Fear)",
+      "metric": "💎 24h: -2.1% • Sentiment: 11 (Extreme Fear)",
       "fng": {
-        "value": "10",
+        "value": "11",
         "sentiment": "Extreme Fear"
       }
     },
     {
       "category": "finance",
       "source": "CoinGecko Trending",
-      "title": "Aero (AERO)",
-      "rank": 124,
-      "url": "https://www.coingecko.com/en/coins/aero",
-      "badge": "Rank #124",
-      "metric": "💎 24h: -2.7% • Sentiment: 10 (Extreme Fear)",
+      "title": "Zcash (ZEC)",
+      "rank": 11,
+      "url": "https://www.coingecko.com/en/coins/zcash",
+      "badge": "Rank #11",
+      "metric": "💎 24h: -2.2% • Sentiment: 11 (Extreme Fear)",
       "fng": {
-        "value": "10",
-        "sentiment": "Extreme Fear"
-      }
-    },
-    {
-      "category": "finance",
-      "source": "CoinGecko Trending",
-      "title": "Pons (PONS)",
-      "rank": 308,
-      "url": "https://www.coingecko.com/en/coins/pons",
-      "badge": "Rank #308",
-      "metric": "💎 24h: +2.8% • Sentiment: 10 (Extreme Fear)",
-      "fng": {
-        "value": "10",
+        "value": "11",
         "sentiment": "Extreme Fear"
       }
     },
     {
       "category": "social",
       "source": "Fediverse / Mastodon",
-      "title": "Ride a Tesla and experience 0-60 in just 700,000 additional child deaths per year.Read what NY Times Columnist Nicholas Kristof found in Sou...",
-      "author": "@randahl",
-      "url": "https://mastodon.social/@randahl/117695910011637142",
+      "title": "Billionaire Musk let Iran use Starlink to retaliate against the USA.Billionaire Huang exposed the USA&#39;s security to Chinese spying.Billi...",
+      "author": "@QasimRashid",
+      "url": "https://mastodon.social/@QasimRashid/117697794888102232",
       "badge": "Viral Post",
-      "metric": "❤️ 145 • 🔁 158"
+      "metric": "❤️ 50 • 🔁 57"
     },
     {
       "category": "social",
       "source": "Fediverse / Mastodon",
-      "title": "in the age of agentic desktop, we are proud to announce that we're going to do absolutely nothing because agentic desktop is garbage for ass...",
-      "author": "@chimera",
-      "url": "https://gts.chimera-linux.org/@chimera/statuses/01M8HWSZVGHCR526C0FNCZCG3N",
+      "title": "The Trump family’s crypto company is borrowing its own stablecoin against its own token from a platform built by its own adviser at 30% inte...",
+      "author": "@molly0xfff",
+      "url": "https://hachyderm.io/@molly0xfff/117697234030689445",
       "badge": "Viral Post",
-      "metric": "❤️ 47 • 🔁 191"
-    },
-    {
-      "category": "social",
-      "source": "Fediverse / Mastodon",
-      "title": "It&#39;s hard to write calmly about this. While the physics are against orbital AI datacenters being viable, one country self-assigning its ...",
-      "author": "@JulianOliver",
-      "url": "https://mastodon.social/@JulianOliver/117696096019652708",
-      "badge": "Viral Post",
-      "metric": "❤️ 82 • 🔁 98"
-    },
-    {
-      "category": "social",
-      "source": "Fediverse / Mastodon",
-      "title": "Here&#39;s my little companion and adventurer-to-be ... she will be coming home with me on December 19th. I&#39;ve named her Winter Solstice...",
-      "author": "@2ruth",
-      "url": "https://mastodon.social/@2ruth/117696242743113249",
-      "badge": "Viral Post",
-      "metric": "❤️ 94 • 🔁 37"
-    },
-    {
-      "category": "social",
-      "source": "Fediverse / Mastodon",
-      "title": "Please for the love of God if you run an event or know someone who does, STOP MAKING INSTAGRAM OR FACEBOOK THE ONLY PLACES THE EVENT DETAILS...",
-      "author": "@Elizafox",
-      "url": "https://social.treehouse.systems/@Elizafox/117696002141727773",
-      "badge": "Viral Post",
-      "metric": "❤️ 194 • 🔁 138"
-    },
-    {
-      "category": "social",
-      "source": "Fediverse / Mastodon",
-      "title": "Four years or so ago my grandkids recommended Mastodon to me. A virtual community at the intersection of tech, science, art and information ...",
-      "author": "@NorcalGma2",
-      "url": "https://sfba.social/@NorcalGma2/117695595047512805",
-      "badge": "Viral Post",
-      "metric": "❤️ 526 • 🔁 188"
+      "metric": "❤️ 132 • 🔁 139"
     },
     {
       "category": "social",
@@ -2025,16 +1980,43 @@
       "author": "@redsad",
       "url": "https://ohai.social/@redsad/117696406432925666",
       "badge": "Viral Post",
-      "metric": "❤️ 89 • 🔁 74"
+      "metric": "❤️ 700 • 🔁 393"
     },
     {
       "category": "social",
       "source": "Fediverse / Mastodon",
-      "title": "Can we stop using “blacklisted” and “whitelisted”, y’all? The connotations are pretty shitty.Use “deny-list” and “allow-list”. I promise nob...",
-      "author": "@drahardja",
-      "url": "https://sfba.social/@drahardja/117696284862609593",
+      "title": "We're dealing with a huge shortage of disk space at Internet Archive and I think the next set of materials I'm going to have to talk with pe...",
+      "author": "@textfiles",
+      "url": "https://mastodon.archive.org/@textfiles/117696816188515156",
       "badge": "Viral Post",
-      "metric": "❤️ 93 • 🔁 95"
+      "metric": "❤️ 324 • 🔁 183"
+    },
+    {
+      "category": "social",
+      "source": "Fediverse / Mastodon",
+      "title": "Please for the love of God if you run an event or know someone who does, STOP MAKING INSTAGRAM OR FACEBOOK THE ONLY PLACES THE EVENT DETAILS...",
+      "author": "@Elizafox",
+      "url": "https://social.treehouse.systems/@Elizafox/117696002141727773",
+      "badge": "Viral Post",
+      "metric": "❤️ 881 • 🔁 552"
+    },
+    {
+      "category": "social",
+      "source": "Fediverse / Mastodon",
+      "title": "When my toothbrush detects that it's time to replace the head, it lights up a big ol' fuck-you-orange LED that is always in your line of sig...",
+      "author": "@alice",
+      "url": "https://lgbtqia.space/@alice/117697011885531846",
+      "badge": "Viral Post",
+      "metric": "❤️ 242 • 🔁 110"
+    },
+    {
+      "category": "social",
+      "source": "Fediverse / Mastodon",
+      "title": "The existence of strongly typed and stringly typed programming languages implies somewhere there is a strangely typed programming language",
+      "author": "@mcc",
+      "url": "https://mastodon.social/@mcc/117697806002722419",
+      "badge": "Viral Post",
+      "metric": "❤️ 35 • 🔁 11"
     },
     {
       "category": "social",
@@ -2043,7 +2025,7 @@
       "description": "Almost 10,000 women and girls who took part in nationwide protests in October give testimony about disrupted menstrual c",
       "url": "https://www.theguardian.com/global-development/2026/nov/27/thousands-of-girls-and-women-report-bleeding-and-miscarriages-after-french-police-use-of-teargas",
       "badge": "Shared Link",
-      "metric": "🔥 220 shares"
+      "metric": "🔥 2 shares"
     },
     {
       "category": "social",
@@ -2052,7 +2034,7 @@
       "description": "In South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.",
       "url": "https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html",
       "badge": "Shared Link",
-      "metric": "🔥 245 shares"
+      "metric": "🔥 40 shares"
     },
     {
       "category": "social",
@@ -2061,7 +2043,16 @@
       "description": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas",
       "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
       "badge": "Shared Link",
-      "metric": "🔥 200 shares"
+      "metric": "🔥 10 shares"
+    },
+    {
+      "category": "social",
+      "source": "Mastodon Viral News",
+      "title": "Trump’s crypto company scrambles to save a loan backed by its own token",
+      "description": "To save a loan backed by its own token, World Liberty sold its ETH at a loss and borrowed its own stablecoin — raising q",
+      "url": "https://www.citationneeded.news/world-liberty-dolomite-loan/",
+      "badge": "Shared Link",
+      "metric": "🔥 153 shares"
     },
     {
       "category": "social",
@@ -2070,7 +2061,7 @@
       "description": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies",
       "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
       "badge": "Shared Link",
-      "metric": "🔥 194 shares"
+      "metric": "🔥 14 shares"
     },
     {
       "category": "social",
@@ -2079,16 +2070,34 @@
       "description": "Satellites burning up in the atmosphere could soon release more material than meteorites, threatening the ozone layer.",
       "url": "https://theconversation.com/spacex-plans-to-launch-a-million-new-satellites-but-their-environmental-impact-has-barely-been-assessed-297767",
       "badge": "Shared Link",
-      "metric": "🔥 137 shares"
+      "metric": "🔥 4 shares"
     },
     {
-      "category": "social",
-      "source": "Mastodon Viral News",
-      "title": "The explosion of extreme wealth is the major problem of our time",
-      "description": "At this pivotal moment in American history, let us move forward together to take on and defeat a powerful, greedy and co",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time",
-      "badge": "Shared Link",
-      "metric": "🔥 397 shares"
+      "category": "tech",
+      "source": "Techmeme",
+      "title": "India's free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical SQL injection bug; over 1,000 live deployments must patch (Simon Sharwood/The Register)",
+      "description": "Simon Sharwood / The Register:\nIndia's free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical S...",
+      "url": "https://www.techmeme.com/261128/p13#a261128p13",
+      "badge": "Curated Tech",
+      "metric": "⚡ Top Industry Story"
+    },
+    {
+      "category": "tech",
+      "source": "Techmeme",
+      "title": "UK's Department for Work and Pensions confirms a cyberattack a day after taking its portal offline; officials say no evidence personal data was compromised (Nadeem Badshah/The Guardian)",
+      "description": "Nadeem Badshah / The Guardian:\nUK's Department for Work and Pensions confirms a cyberattack a day after taking its portal offline;...",
+      "url": "https://www.techmeme.com/261128/p12#a261128p12",
+      "badge": "Curated Tech",
+      "metric": "⚡ Top Industry Story"
+    },
+    {
+      "category": "tech",
+      "source": "Techmeme",
+      "title": "Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive (Simon Willison/Simon Willison's Weblog)",
+      "description": "Simon Willison / Simon Willison's Weblog:\nFrontier LLMs' code-driven AI illustrations are more useful than images from models like...",
+      "url": "https://www.techmeme.com/261128/p11#a261128p11",
+      "badge": "Curated Tech",
+      "metric": "⚡ Top Industry Story"
     },
     {
       "category": "tech",
@@ -2154,33 +2163,6 @@
       "metric": "⚡ Top Industry Story"
     },
     {
-      "category": "tech",
-      "source": "Techmeme",
-      "title": "Sweden-based Trustly, which lets merchants accept payments via bank transfers, raised $60M from Nordic Capital and others, taking its total funding to $450M+ (John Reynolds/Tech.eu)",
-      "description": "John Reynolds / Tech.eu:\nSweden-based Trustly, which lets merchants accept payments via bank transfers, raised $60M from Nordic Ca...",
-      "url": "https://www.techmeme.com/261128/p3#a261128p3",
-      "badge": "Curated Tech",
-      "metric": "⚡ Top Industry Story"
-    },
-    {
-      "category": "tech",
-      "source": "Techmeme",
-      "title": "COO Jen Wong says 80%+ of Reddit's monetization comes from logged-in users whose time on the site rises from 5 min/day in year one to 40 min/day by year five (Eleanor Pringle/Fortune)",
-      "description": "Eleanor Pringle / Fortune:\nCOO Jen Wong says 80%+ of Reddit's monetization comes from logged-in users whose time on the site rises...",
-      "url": "https://www.techmeme.com/261128/p2#a261128p2",
-      "badge": "Curated Tech",
-      "metric": "⚡ Top Industry Story"
-    },
-    {
-      "category": "tech",
-      "source": "Techmeme",
-      "title": "Embo, which is developing world models for robotics trained on massive amounts of internet video, emerges from stealth with a $110M seed led by a16z (Embo)",
-      "description": "Embo:\nEmbo, which is developing world models for robotics trained on massive amounts of internet video, emerges from stealth with ...",
-      "url": "https://www.techmeme.com/261128/p1#a261128p1",
-      "badge": "Curated Tech",
-      "metric": "⚡ Top Industry Story"
-    },
-    {
       "category": "global",
       "source": "BBC World News",
       "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
@@ -2192,8 +2174,8 @@
     {
       "category": "global",
       "source": "BBC World News",
-      "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
-      "description": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "description": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
       "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
       "badge": "Breaking News",
       "metric": "🌐 World Headline"
@@ -2210,6 +2192,15 @@
     {
       "category": "global",
       "source": "BBC World News",
+      "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
+      "description": "The disgraced former newsreader denies his Observer interview is part of a campaign to rehab his image.",
+      "url": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
+      "badge": "Breaking News",
+      "metric": "🌐 World Headline"
+    },
+    {
+      "category": "global",
+      "source": "BBC World News",
       "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
       "description": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?",
       "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
@@ -2219,191 +2210,182 @@
     {
       "category": "global",
       "source": "BBC World News",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "title": "Pupils to learn financial literacy and how to spot misinformation",
+      "description": "The national curriculum overhaul will also see compulsory citizenship lessons for primary school pupils.",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4gqwv21n3o?at_medium=RSS&at_campaign=rss",
       "badge": "Breaking News",
       "metric": "🌐 World Headline"
     },
     {
       "category": "global",
       "source": "BBC World News",
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "description": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "title": "Ministers consider new funding to support terror victims",
+      "description": "The PM has promised to improve financial support offered to victims, with a new compensation scheme as one option.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrlgzx8dw3jo?at_medium=RSS&at_campaign=rss",
       "badge": "Breaking News",
       "metric": "🌐 World Headline"
     },
     {
       "category": "global",
       "source": "BBC World News",
-      "title": "'I don't know what I'd do without it': Is this the end for Poundland?",
-      "description": "With baskets loaded full of bargains, shoppers at the much-loved chain tell the BBC the high street doesn't need more empty shops.",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+      "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
+      "description": "The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex.",
+      "url": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
       "badge": "Breaking News",
       "metric": "🌐 World Headline"
     },
     {
       "category": "global",
       "source": "BBC World News",
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "description": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "title": "The backlash over 'fake' assistance dogs",
+      "description": "More people are using medical assistance dogs - but it's creating tensions",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o?at_medium=RSS&at_campaign=rss",
       "badge": "Breaking News",
       "metric": "🌐 World Headline"
     },
     {
       "category": "global",
       "source": "BBC World News",
-      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-      "description": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-      "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-      "badge": "Breaking News",
-      "metric": "🌐 World Headline"
-    },
-    {
-      "category": "global",
-      "source": "BBC World News",
-      "title": "Carly Rae Jepsen's viral hit proves what fans knew all along",
-      "description": "The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost.",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dgp88p744o?at_medium=RSS&at_campaign=rss",
+      "title": "The Christmas menu 2026 makeover: From picky bits to pistachio tiramisu",
+      "description": "Vol-au-vents are back, tiramisu is rivalling trifle and lobster is no longer reserved for special occasions. From nostalgic party food to affordable luxury ingredients, these are the festive food trends shaping Christmas celebrations this year",
+      "url": "https://www.bbc.co.uk/food/articles/cxe89zqpepvvo?at_medium=RSS&at_campaign=rss",
       "badge": "Breaking News",
       "metric": "🌐 World Headline"
     },
     {
       "category": "global",
       "source": "Wikipedia Top",
-      "title": "Joe Milton",
-      "views": 385182,
-      "url": "https://en.wikipedia.org/wiki/Joe_Milton",
+      "title": "Bronson Reed",
+      "views": 705423,
+      "url": "https://en.wikipedia.org/wiki/Bronson_Reed",
       "badge": "Knowledge Spike",
-      "metric": "👁️ 385,182 views"
+      "metric": "👁️ 705,423 views"
     },
     {
       "category": "global",
       "source": "Wikipedia Top",
-      "title": ".xxx",
-      "views": 249819,
-      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "title": "Archaic smile",
+      "views": 262694,
+      "url": "https://en.wikipedia.org/wiki/Archaic_smile",
       "badge": "Knowledge Spike",
-      "metric": "👁️ 249,819 views"
+      "metric": "👁️ 262,694 views"
     },
     {
       "category": "global",
       "source": "Wikipedia Top",
       "title": "Ramayana: Part 1",
-      "views": 229774,
+      "views": 248713,
       "url": "https://en.wikipedia.org/wiki/Ramayana:_Part_1",
       "badge": "Knowledge Spike",
-      "metric": "👁️ 229,774 views"
+      "metric": "👁️ 248,713 views"
     },
     {
       "category": "global",
       "source": "Wikipedia Top",
-      "title": "Deaths in 2026",
-      "views": 127653,
-      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+      "title": ".xxx",
+      "views": 237541,
+      "url": "https://en.wikipedia.org/wiki/.xxx",
       "badge": "Knowledge Spike",
-      "metric": "👁️ 127,653 views"
+      "metric": "👁️ 237,541 views"
     },
     {
       "category": "global",
       "source": "Wikipedia Top",
-      "title": "Mason Rudolph (American football)",
-      "views": 117924,
-      "url": "https://en.wikipedia.org/wiki/Mason_Rudolph_(American_football)",
+      "title": "P. J. Gallagher (comedian)",
+      "views": 156034,
+      "url": "https://en.wikipedia.org/wiki/P._J._Gallagher_(comedian)",
       "badge": "Knowledge Spike",
-      "metric": "👁️ 117,924 views"
+      "metric": "👁️ 156,034 views"
     },
     {
       "category": "global",
       "source": "Wikipedia Top",
       "title": "Elizabeth Holmes",
-      "views": 117706,
+      "views": 147420,
       "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
       "badge": "Knowledge Spike",
-      "metric": "👁️ 117,706 views"
+      "metric": "👁️ 147,420 views"
+    },
+    {
+      "category": "global",
+      "source": "Wikipedia Top",
+      "title": "Survivor Series: WarGames (2026)",
+      "views": 142922,
+      "url": "https://en.wikipedia.org/wiki/Survivor_Series:_WarGames_(2026)",
+      "badge": "Knowledge Spike",
+      "metric": "👁️ 142,922 views"
     },
     {
       "category": "global",
       "source": "Wikipedia Top",
       "title": "List of highest-grossing Indian films",
-      "views": 116885,
+      "views": 140754,
       "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
       "badge": "Knowledge Spike",
-      "metric": "👁️ 116,885 views"
+      "metric": "👁️ 140,754 views"
+    },
+    {
+      "category": "global",
+      "source": "Wikipedia Top",
+      "title": "Jess Wilson",
+      "views": 140649,
+      "url": "https://en.wikipedia.org/wiki/Jess_Wilson",
+      "badge": "Knowledge Spike",
+      "metric": "👁️ 140,649 views"
+    },
+    {
+      "category": "global",
+      "source": "Wikipedia Top",
+      "title": "Deaths in 2026",
+      "views": 132283,
+      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+      "badge": "Knowledge Spike",
+      "metric": "👁️ 132,283 views"
     },
     {
       "category": "global",
       "source": "Wikipedia Top",
       "title": "Ansel Adams",
-      "views": 111201,
+      "views": 131013,
       "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
       "badge": "Knowledge Spike",
-      "metric": "👁️ 111,201 views"
-    },
-    {
-      "category": "global",
-      "source": "Wikipedia Top",
-      "title": "Aaron Rodgers",
-      "views": 110558,
-      "url": "https://en.wikipedia.org/wiki/Aaron_Rodgers",
-      "badge": "Knowledge Spike",
-      "metric": "👁️ 110,558 views"
-    },
-    {
-      "category": "global",
-      "source": "Wikipedia Top",
-      "title": "Grand Theft Auto VI",
-      "views": 109088,
-      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
-      "badge": "Knowledge Spike",
-      "metric": "👁️ 109,088 views"
+      "metric": "👁️ 131,013 views"
     },
     {
       "category": "global",
       "source": "Wikipedia Top",
       "title": "The Hunger Games: Sunrise on the Reaping",
-      "views": 96530,
+      "views": 112349,
       "url": "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping",
       "badge": "Knowledge Spike",
-      "metric": "👁️ 96,530 views"
+      "metric": "👁️ 112,349 views"
     },
     {
       "category": "global",
       "source": "Wikipedia Top",
       "title": "You Can See Everything",
-      "views": 96240,
+      "views": 110356,
       "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything",
       "badge": "Knowledge Spike",
-      "metric": "👁️ 96,240 views"
+      "metric": "👁️ 110,356 views"
     },
     {
       "category": "global",
       "source": "Wikipedia Top",
-      "title": "Marc Márquez",
-      "views": 86276,
-      "url": "https://en.wikipedia.org/wiki/Marc_Márquez",
+      "title": "2026 Victorian state election",
+      "views": 106115,
+      "url": "https://en.wikipedia.org/wiki/2026_Victorian_state_election",
       "badge": "Knowledge Spike",
-      "metric": "👁️ 86,276 views"
+      "metric": "👁️ 106,115 views"
     },
     {
       "category": "global",
       "source": "Wikipedia Top",
-      "title": "Mike McCarthy",
-      "views": 84922,
-      "url": "https://en.wikipedia.org/wiki/Mike_McCarthy",
+      "title": "The Feeling of Power",
+      "views": 104480,
+      "url": "https://en.wikipedia.org/wiki/The_Feeling_of_Power",
       "badge": "Knowledge Spike",
-      "metric": "👁️ 84,922 views"
-    },
-    {
-      "category": "global",
-      "source": "Wikipedia Top",
-      "title": "Alice Walker",
-      "views": 84827,
-      "url": "https://en.wikipedia.org/wiki/Alice_Walker",
-      "badge": "Knowledge Spike",
-      "metric": "👁️ 84,827 views"
+      "metric": "👁️ 104,480 views"
     }
   ]
 }
